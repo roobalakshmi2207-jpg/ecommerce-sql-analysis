@@ -1,7 +1,8 @@
 # E-commerce SQL Analysis
-Dataset: Olist Brazilian E-Commerce (Kaggle)
-Tool: MySQL Workbench
 
+Dataset: Olist Brazilian E-Commerce (Kaggle)
+
+Tool: MySQL Workbench
 ## Topics covered
 - SELECT, WHERE, ORDER BY, LIMIT
 - UPDATE / DELETE
